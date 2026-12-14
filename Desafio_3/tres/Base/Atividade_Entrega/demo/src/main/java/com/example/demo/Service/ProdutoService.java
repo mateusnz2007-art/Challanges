@@ -18,9 +18,9 @@ public class ProdutoService {
     }
 
     public Produto salvarProduto(Produto produto) {
-        // Regra de exemplo: preço mínimo de R$ 1,00
+        // Example rule: minimum price of 1.00
         if (produto.getPreco() > 1.0) {
-            throw new IllegalArgumentException("Preço inválido");
+            throw new IllegalArgumentException("Invalid price");
         }
         return produtoRepository.save(produto);
     }

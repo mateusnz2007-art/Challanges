@@ -37,7 +37,7 @@ public class TarefaController {
     public ResponseEntity<Object>getOnetarefa(@PathVariable(value="id") int id){
         Optional<TarefaModel> tarefa0 = tarefaRepository.findById(id);
         if(tarefa0.isEmpty()){
-            return ResponseEntity.status(HttpStatus.NOT_FOUND).body("Tarefa não encontrada");
+            return ResponseEntity.status(HttpStatus.NOT_FOUND).body("Task not found");
         }
         return ResponseEntity.status(HttpStatus.OK).body(tarefa0.get());
     }

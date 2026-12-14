@@ -9,7 +9,7 @@ public class Main {
             Produto produto = new Produto(1L, "Notebook", 3500.00);
             ObjectMapper mapper = new ObjectMapper();
             String json = mapper.writeValueAsString(produto);
-            System.out.println(json); // Simula envio pela rede
+            System.out.println(json); // simulates sending over the network
         } catch (Exception e) {
             e.printStackTrace();
         }
